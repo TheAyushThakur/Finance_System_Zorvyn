@@ -24,7 +24,7 @@ Django REST Framework. Built as a backend assessment project.
 ### 1. Clone and enter the project
 ```bash
 git clone https://github.com/TheAyushThakur/Finance_System_Zorvyn.git
-cd finance_system
+cd finance_system_zorvyn
 ```
 
 ### 2. Create and activate virtual environment
